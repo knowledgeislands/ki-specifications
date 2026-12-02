@@ -10,7 +10,7 @@ Targets the **Minimal** conformance level: the required core fields and an execu
 
 3. Replace the placeholder text in `digest-executive.md`.
 
-4. Validate per [`../../tooling/README.md`](../../tooling/README.md):
+4. Validate per [`../../tooling/README.md`](../../tooling/_index.md):
 
    ```sh
    bun x ajv-cli validate --spec=draft2020 -c ajv-formats -s schemas/knowledge-package.schema.json -d manifest.json

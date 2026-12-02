@@ -8,5 +8,5 @@ Knowledge Islands is pre-v1. While it remains at v0.x, this repository accepts n
 
 ## Choose your route
 
-- [Contributor guides](contributor/README.md) - for someone changing the corpus: deciding whether a change needs a proposal, and raising and stewarding a KIP.
-- [Implementer guides](implementer/README.md) - for someone building against a published specification, schema, template, or example.
+- [Contributor guides](contributor/_index.md) - for someone changing the corpus: deciding whether a change needs a proposal, and raising and stewarding a KIP.
+- [Implementer guides](implementer/_index.md) - for someone building against a published specification, schema, template, or example.

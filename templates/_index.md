@@ -22,7 +22,7 @@ Each higher template includes everything in the level below it, so `standard/` i
 
 3. Fill in the placeholder Markdown artefacts (`digest-executive.md`, and for `standard`/`extended`, `digest-technical.md`, `decisions.md`, `handover.md`) with real content, or delete the ones you don't need and remove the corresponding `digests`/`artefacts` entries from `manifest.json`.
 
-4. Validate the manifest against the schema per [`../tooling/README.md`](../tooling/README.md):
+4. Validate the manifest against the schema per [`../tooling/README.md`](../tooling/_index.md):
 
    ```sh
    bun x ajv-cli validate --spec=draft2020 -c ajv-formats -s schemas/knowledge-package.schema.json -d path/to/your-package/manifest.json

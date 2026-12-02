@@ -1,6 +1,6 @@
 ---
-areas: { KIN: 3, RGV: 4 }
-work: ki.reg.guilds
+ki-areas: { KIN: 3, RGV: 4 }
+ki-work: ki.reg.guilds
 ---
 
 # Roadmap issue ledger

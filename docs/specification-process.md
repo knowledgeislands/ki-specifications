@@ -30,7 +30,7 @@ Review -> Withdrawn
 Once a KIP is `Accepted`, it is drafted into a KIS:
 
 1. A maintainer assigns the next sequential `KIS-NNNN` number, per [numbering.md](numbering.md), and a directory `KIS-NNNN-<slug>` is created under [../specifications/](../specifications/).
-2. The KIS is drafted using the accepted KIP's proposal and rationale as its basis, using the file set described in [../specifications/README.md](../specifications/README.md).
+2. The KIS is drafted using the accepted KIP's proposal and rationale as its basis, using the file set described in [../specifications/README.md](../specifications/_index.md).
 3. The KIS is published at status `Draft`, version `1.0.0` (or the first minor version appropriate to its scope), per [versioning.md](versioning.md).
 4. Implementers build against the Draft KIS. Once there is real implementation experience — working packages, schemas, or tooling built against it, with no unresolved structural problems found — a maintainer promotes the KIS to `Active`, and marks the originating KIP `Implemented`.
 5. An `Active` KIS may later be marked `Deprecated`, signalling it should not be used for new work though existing conformant packages remain valid, typically because a successor KIS is intended or already drafted.

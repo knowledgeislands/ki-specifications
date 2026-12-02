@@ -40,7 +40,7 @@ Together the two series separate the deliberative process (KIP: should we do thi
 
 ## Current documents
 
-No KIPs or KIS documents are currently registered. The series start afresh at `KIP-000001` and `KIS-0001`; see [proposals/README.md](proposals/README.md) and [specifications/README.md](specifications/README.md) for the registries.
+No KIPs or KIS documents are currently registered. The series start afresh at `KIP-000001` and `KIS-0001`; see [proposals/README.md](proposals/_index.md) and [specifications/README.md](specifications/_index.md) for the registries.
 
 ## How to propose a change
 

@@ -6,7 +6,7 @@ This guide describes how an organisation or tool adopts Knowledge Packages, with
 
 ## Pick a conformance level
 
-Decide which conformance level fits the work at hand: `minimal`, `standard`, or `extended` (see [../templates/README.md](../templates/README.md) for what each level expects).
+Decide which conformance level fits the work at hand: `minimal`, `standard`, or `extended` (see [../templates/README.md](../templates/_index.md) for what each level expects).
 
 A short-lived, low-stakes task may only need `minimal`; ongoing, governed work usually warrants `standard` or `extended`.
 
@@ -18,7 +18,7 @@ Each template is a minimal, valid file set that can be copied and filled in.
 
 ## Validate
 
-Validate the manifest against the schema before treating it as conformant; see [../tooling/README.md](../tooling/README.md) for the current validation command.
+Validate the manifest against the schema before treating it as conformant; see [../tooling/README.md](../tooling/_index.md) for the current validation command.
 
 Validate again after any edit that changes required fields, adds an extension, or changes lifecycle or classification.
 
