@@ -18,6 +18,7 @@ title = "Knowledge Islands Specifications"
 capital = "https://github.com/knowledgeislands/ki-principal"
 description = "Pre-v1 holding repository for future Knowledge Islands-wide specifications; repository-level specifications remain local."
 repo_code = "KI-SPEC"
+maturity = "founding"
 supported_runtimes = [
   "claude-code",
   "claude-desktop",
