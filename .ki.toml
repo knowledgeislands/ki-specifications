@@ -73,6 +73,7 @@ components = [
   "knowledge-ingress",
   "repository-governance",
 ]
+project_required = true
 
 [skills.ki-work-roadmap.areas]
 KIN = "Knowledge ingress"
