@@ -40,7 +40,7 @@ Changes to roles, decision-making, or the KIP-to-KIS pipeline are themselves pro
 
 ## Where the rules live
 
-This guide walks the routing; it does not define it. `GOVERNANCE.md` is the authority for amending an accepted KIS and for who decides, and `docs/versioning.md` is the authority for what counts as a patch, minor, or major change. If this guide and those documents disagree, they win; raise an editorial fix against this guide.
+This guide walks the routing; it does not define it. `governance.md` is the authority for amending an accepted KIS and for who decides, and `docs/versioning.md` is the authority for what counts as a patch, minor, or major change. If this guide and those documents disagree, they win; raise an editorial fix against this guide.
 
 ## If you are still unsure
 

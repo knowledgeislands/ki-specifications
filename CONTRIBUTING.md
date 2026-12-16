@@ -36,7 +36,7 @@ See [docs/numbering.md](docs/numbering.md) for the full numbering rules, and [do
 - A KIP moves from `Draft` to `Review` once its file set is complete and it is ready for scrutiny.
 - Reviewers check: is the problem real and clearly scoped, is the proposed change consistent with existing KIS documents and terminology, are alternatives fairly represented, is the change minimal and extensible rather than over-specified.
 - The outcome of review is `Accepted`, `Rejected`, or `Withdrawn` by the author.
-- An `Accepted` KIP is later marked `Implemented` once its corresponding KIS is published; see [GOVERNANCE.md](governance.md) for decision-making authority.
+- An `Accepted` KIP is later marked `Implemented` once its corresponding KIS is published; see [governance.md](governance.md) for decision-making authority.
 
 ## Authoring rules
 

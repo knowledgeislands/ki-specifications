@@ -5,9 +5,9 @@
 type = "lifecycle"
 question = "Which statuses does a KIP move through, and which transitions are allowed between them?"
 audience = "Proposal authors, reviewers and maintainers"
-traced = ["docs/specification-process.md", "GOVERNANCE.md", "proposals/README.md"]
+traced = ["docs/specification-process.md", "governance.md", "proposals/README.md"]
 stale_when = "a KIP status is added, removed or renamed, or a transition between KIP statuses changes"
-regenerate = "Build an Archify lifecycle diagram of the KIP status flow from docs/specification-process.md, its KIP lifecycle section and status-flow diagram, checked against GOVERNANCE.md and proposals/README.md. Cite file and line for every state, keep the existing layout where the facts have not changed, and finalize at showcase quality with --repo-root."
+regenerate = "Build an Archify lifecycle diagram of the KIP status flow from docs/specification-process.md, its KIP lifecycle section and status-flow diagram, checked against governance.md and proposals/README.md. Cite file and line for every state, keep the existing layout where the facts have not changed, and finalize at showcase quality with --repo-root."
 last_checked = "244aed21dcf0313fb15c1d16bff7ac2e01560928"
 svg_form = "ki"
 
@@ -15,8 +15,8 @@ svg_form = "ki"
 type = "lifecycle"
 question = "Which statuses does a KIS move through, and which transitions are allowed between them?"
 audience = "Specification editors, implementers and maintainers"
-traced = ["docs/specification-process.md", "GOVERNANCE.md"]
+traced = ["docs/specification-process.md", "governance.md"]
 stale_when = "a KIS status is added, removed or renamed, or a transition between KIS statuses changes"
-regenerate = "Build an Archify lifecycle diagram of the KIS status flow from docs/specification-process.md, its From Accepted KIP to KIS section and status-flow diagram, checked against GOVERNANCE.md. Cite file and line for every state, keep the existing layout where the facts have not changed, and finalize at showcase quality with --repo-root."
+regenerate = "Build an Archify lifecycle diagram of the KIS status flow from docs/specification-process.md, its From Accepted KIP to KIS section and status-flow diagram, checked against governance.md. Cite file and line for every state, keep the existing layout where the facts have not changed, and finalize at showcase quality with --repo-root."
 last_checked = "244aed21dcf0313fb15c1d16bff7ac2e01560928"
 svg_form = "ki"

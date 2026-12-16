@@ -69,4 +69,4 @@ A maintainer records the outcome and its date in `status.md`:
 
 ## Where the rules live
 
-`CONTRIBUTING.md` is the authority for the KIP file set and the numbering request steps, `GOVERNANCE.md` for who decides, `docs/numbering.md` for numbering, and `docs/specification-process.md` for the full lifecycle. If this guide and those documents disagree, they win.
+`CONTRIBUTING.md` is the authority for the KIP file set and the numbering request steps, `governance.md` for who decides, `docs/numbering.md` for numbering, and `docs/specification-process.md` for the full lifecycle. If this guide and those documents disagree, they win.
