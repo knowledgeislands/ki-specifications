@@ -6,7 +6,7 @@ A Knowledge Islands Proposal (KIP) makes the case for a change. It sets out a pr
 
 Each KIP lives in its own directory named `KIP-NNNNNN-<slug>` (six-digit number, never reused) and carries, at minimum, a `README.md` index, a `proposal.md`, and a `status.md`. Most also carry a `rationale.md` and an `alternatives.md`. KIP numbers and KIS numbers are assigned independently.
 
-For how a proposal is raised, reviewed and progressed through its statuses, see the specification process at [`../docs/specification-process.md`](../docs/specification-process.md) and the project governance at [`../GOVERNANCE.md`](../GOVERNANCE.md).
+For how a proposal is raised, reviewed and progressed through its statuses, see the specification process at [`../docs/specification-process.md`](../docs/specification-process.md) and the project governance at [`../GOVERNANCE.md`](../governance.md).
 
 ## Statuses
 

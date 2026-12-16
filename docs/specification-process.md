@@ -2,7 +2,7 @@
 
 This section is informative.
 
-This document describes the full lifecycle of a KIP (Knowledge Islands Proposal) and of a KIS (Knowledge Islands Specification) in detail, beyond the summary in [GOVERNANCE.md](../GOVERNANCE.md).
+This document describes the full lifecycle of a KIP (Knowledge Islands Proposal) and of a KIS (Knowledge Islands Specification) in detail, beyond the summary in [GOVERNANCE.md](../governance.md).
 
 ## The KIP lifecycle
 

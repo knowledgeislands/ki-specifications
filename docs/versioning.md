@@ -12,7 +12,7 @@ This version describes the specification text and the normative contract it defi
 
 - **Patch** — editorial changes with no effect on conformance.
 - **Minor** — compatible additions, such as new optional fields.
-- **Major** — breaking changes, always originating in a new KIP per [../GOVERNANCE.md](../GOVERNANCE.md).
+- **Major** — breaking changes, always originating in a new KIP per [../GOVERNANCE.md](../governance.md).
 
 ## (b) Schema versions
 
